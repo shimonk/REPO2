@@ -1,0 +1,655 @@
+<?php
+/*
+Template Name: Privacy Policy
+*/
+get_header(); ?>
+
+<main class="main-content legal-page">
+    <div class="container">
+        <div class="legal-content">
+            <h1>
+                <?php 
+                if (function_exists('pll_current_language')) {
+                    $current_lang = pll_current_language();
+                    switch($current_lang) {
+                        case 'fr':
+                            echo 'Politique de Confidentialité';
+                            break;
+                        case 'he':
+                            echo 'מדיניות פרטיות';
+                            break;
+                        default:
+                            echo 'Privacy Policy';
+                    }
+                } else {
+                    echo 'Privacy Policy';
+                }
+                ?>
+            </h1>
+            
+            <div class="last-updated">
+                <?php 
+                if (function_exists('pll_current_language')) {
+                    $current_lang = pll_current_language();
+                    switch($current_lang) {
+                        case 'fr':
+                            echo 'Dernière mise à jour : ' . date('d/m/Y');
+                            break;
+                        case 'he':
+                            echo 'עדכון אחרון: ' . date('d/m/Y');
+                            break;
+                        default:
+                            echo 'Last updated: ' . date('m/d/Y');
+                    }
+                } else {
+                    echo 'Last updated: ' . date('m/d/Y');
+                }
+                ?>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '1. Informations que nous collectons';
+                                break;
+                            case 'he':
+                                echo '1. מידע שאנו אוספים';
+                                break;
+                            default:
+                                echo '1. Information We Collect';
+                        }
+                    } else {
+                        echo '1. Information We Collect';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Nous collectons les informations suivantes lorsque vous utilisez notre site web et nos services immobiliers :';
+                                break;
+                            case 'he':
+                                echo 'אנו אוספים את המידע הבא כאשר אתם משתמשים באתר ובשירותי הנדל"ן שלנו:';
+                                break;
+                            default:
+                                echo 'We collect the following information when you use our website and real estate services:';
+                        }
+                    } else {
+                        echo 'We collect the following information when you use our website and real estate services:';
+                    }
+                    ?>
+                </p>
+                <ul>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Informations personnelles : nom, email, numéro de téléphone';
+                                    break;
+                                case 'he':
+                                    echo 'מידע אישי: שם, אימייל, מספר טלפון';
+                                    break;
+                                default:
+                                    echo 'Personal information: name, email, phone number';
+                            }
+                        } else {
+                            echo 'Personal information: name, email, phone number';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Préférences immobilières : type de propriété, budget, localisation';
+                                    break;
+                                case 'he':
+                                    echo 'העדפות נדל"ן: סוג נכס, תקציב, מיקום';
+                                    break;
+                                default:
+                                    echo 'Real estate preferences: property type, budget, location';
+                            }
+                        } else {
+                            echo 'Real estate preferences: property type, budget, location';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Données techniques : adresse IP, type de navigateur, temps d\'accès';
+                                    break;
+                                case 'he':
+                                    echo 'נתונים טכניים: כתובת IP, סוג דפדפן, זמני גישה';
+                                    break;
+                                default:
+                                    echo 'Technical data: IP address, browser type, access times';
+                            }
+                        } else {
+                            echo 'Technical data: IP address, browser type, access times';
+                        }
+                        ?>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '2. Comment nous utilisons vos informations';
+                                break;
+                            case 'he':
+                                echo '2. כיצד אנו משתמשים במידע שלכם';
+                                break;
+                            default:
+                                echo '2. How We Use Your Information';
+                        }
+                    } else {
+                        echo '2. How We Use Your Information';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Nous utilisons vos informations pour :';
+                                break;
+                            case 'he':
+                                echo 'אנו משתמשים במידע שלכם עבור:';
+                                break;
+                            default:
+                                echo 'We use your information to:';
+                        }
+                    } else {
+                        echo 'We use your information to:';
+                    }
+                    ?>
+                </p>
+                <ul>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Fournir nos services immobiliers et vous contacter';
+                                    break;
+                                case 'he':
+                                    echo 'לספק את שירותי הנדל"ן שלנו וליצור איתכם קשר';
+                                    break;
+                                default:
+                                    echo 'Provide our real estate services and contact you';
+                            }
+                        } else {
+                            echo 'Provide our real estate services and contact you';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Personnaliser notre site web selon vos préférences';
+                                    break;
+                                case 'he':
+                                    echo 'להתאים אישית את האתר שלנו לפי ההעדפות שלכם';
+                                    break;
+                                default:
+                                    echo 'Customize our website according to your preferences';
+                            }
+                        } else {
+                            echo 'Customize our website according to your preferences';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Analyser l\'utilisation du site pour l\'améliorer';
+                                    break;
+                                case 'he':
+                                    echo 'לנתח את השימוש באתר כדי לשפר אותו';
+                                    break;
+                                default:
+                                    echo 'Analyze website usage to improve it';
+                            }
+                        } else {
+                            echo 'Analyze website usage to improve it';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Vous envoyer des informations sur nos propriétés (avec votre consentement)';
+                                    break;
+                                case 'he':
+                                    echo 'לשלוח לכם מידע על הנכסים שלנו (בהסכמתכם)';
+                                    break;
+                                default:
+                                    echo 'Send you information about our properties (with your consent)';
+                            }
+                        } else {
+                            echo 'Send you information about our properties (with your consent)';
+                        }
+                        ?>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '3. Cookies et Technologies de Suivi';
+                                break;
+                            case 'he':
+                                echo '3. עוגיות וטכנולוגיות מעקב';
+                                break;
+                            default:
+                                echo '3. Cookies and Tracking Technologies';
+                        }
+                    } else {
+                        echo '3. Cookies and Tracking Technologies';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Nous utilisons des cookies et des technologies similaires pour améliorer votre expérience sur notre site, analyser le trafic et personnaliser le contenu. Vous pouvez contrôler l\'utilisation des cookies via les paramètres de votre navigateur.';
+                                break;
+                            case 'he':
+                                echo 'אנו משתמשים בעוגיות ובטכנולוגיות דומות כדי לשפר את החוויה שלכם באתר, לנתח תנועה ולהתאים אישית תוכן. תוכלו לשלוט בשימוש בעוגיות דרך הגדרות הדפדפן שלכם.';
+                                break;
+                            default:
+                                echo 'We use cookies and similar technologies to enhance your website experience, analyze traffic, and personalize content. You can control cookie usage through your browser settings.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '4. Partage d\'Informations';
+                                break;
+                            case 'he':
+                                echo '4. שיתוף מידע';
+                                break;
+                            default:
+                                echo '4. Information Sharing';
+                        }
+                    } else {
+                        echo '4. Information Sharing';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Nous ne vendons, n\'échangeons ni ne louons vos informations personnelles à des tiers. Nous pouvons partager vos informations uniquement dans les cas suivants :';
+                                break;
+                            case 'he':
+                                echo 'איננו מוכרים, מחליפים או משכירים את המידע האישי שלכם לצדדים שלישיים. אנחנו עשויים לשתף את המידע שלכם רק במקרים הבאים:';
+                                break;
+                            default:
+                                echo 'We do not sell, trade, or rent your personal information to third parties. We may share your information only in the following cases:';
+                        }
+                    } else {
+                        echo 'We do not sell, trade, or rent your personal information to third parties. We may share your information only in the following cases:';
+                    }
+                    ?>
+                </p>
+                <ul>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Avec votre consentement explicite';
+                                    break;
+                                case 'he':
+                                    echo 'בהסכמתכם המפורשת';
+                                    break;
+                                default:
+                                    echo 'With your explicit consent';
+                            }
+                        } else {
+                            echo 'With your explicit consent';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Pour se conformer aux obligations légales';
+                                    break;
+                                case 'he':
+                                    echo 'כדי לעמוד בהתחייבויות חוקיות';
+                                    break;
+                                default:
+                                    echo 'To comply with legal obligations';
+                            }
+                        } else {
+                            echo 'To comply with legal obligations';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Avec des partenaires de confiance pour fournir nos services';
+                                    break;
+                                case 'he':
+                                    echo 'עם שותפים מהימנים כדי לספק את השירותים שלנו';
+                                    break;
+                                default:
+                                    echo 'With trusted partners to provide our services';
+                            }
+                        } else {
+                            echo 'With trusted partners to provide our services';
+                        }
+                        ?>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '5. Sécurité des Données';
+                                break;
+                            case 'he':
+                                echo '5. אבטחת נתונים';
+                                break;
+                            default:
+                                echo '5. Data Security';
+                        }
+                    } else {
+                        echo '5. Data Security';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Nous mettons en place des mesures de sécurité appropriées pour protéger vos informations contre l\'accès non autorisé, la modification, la divulgation ou la destruction. Toutes les données sensibles sont chiffrées et stockées sur des serveurs sécurisés.';
+                                break;
+                            case 'he':
+                                echo 'אנו מיישמים אמצעי אבטחה מתאימים כדי להגן על המידע שלכם מפני גישה לא מורשית, שינוי, חשיפה או הרס. כל הנתונים הרגישים מוצפנים ומאוחסנים בשרתים מאובטחים.';
+                                break;
+                            default:
+                                echo 'We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction. All sensitive data is encrypted and stored on secure servers.';
+                        }
+                    } else {
+                        echo 'We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction. All sensitive data is encrypted and stored on secure servers.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '6. Vos Droits';
+                                break;
+                            case 'he':
+                                echo '6. הזכויות שלכם';
+                                break;
+                            default:
+                                echo '6. Your Rights';
+                        }
+                    } else {
+                        echo '6. Your Rights';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Vous avez le droit de :';
+                                break;
+                            case 'he':
+                                echo 'יש לכם זכות:';
+                                break;
+                            default:
+                                echo 'You have the right to:';
+                        }
+                    } else {
+                        echo 'You have the right to:';
+                    }
+                    ?>
+                </p>
+                <ul>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Accéder à vos données personnelles';
+                                    break;
+                                case 'he':
+                                    echo 'לגשת לנתונים האישיים שלכם';
+                                    break;
+                                default:
+                                    echo 'Access your personal data';
+                            }
+                        } else {
+                            echo 'Access your personal data';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Corriger des informations inexactes';
+                                    break;
+                                case 'he':
+                                    echo 'לתקן מידע לא מדויק';
+                                    break;
+                                default:
+                                    echo 'Correct inaccurate information';
+                            }
+                        } else {
+                            echo 'Correct inaccurate information';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Demander la suppression de vos données';
+                                    break;
+                                case 'he':
+                                    echo 'לבקש מחיקת הנתונים שלכם';
+                                    break;
+                                default:
+                                    echo 'Request deletion of your data';
+                            }
+                        } else {
+                            echo 'Request deletion of your data';
+                        }
+                        ?>
+                    </li>
+                    <li>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Vous désabonner des communications marketing';
+                                    break;
+                                case 'he':
+                                    echo 'להסיר את עצמכם מתקשורת שיווקית';
+                                    break;
+                                default:
+                                    echo 'Opt-out of marketing communications';
+                            }
+                        } else {
+                            echo 'Opt-out of marketing communications';
+                        }
+                        ?>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '7. Intégration CRM';
+                                break;
+                            case 'he':
+                                echo '7. אינטגרציית CRM';
+                                break;
+                            default:
+                                echo '7. CRM Integration';
+                        }
+                    } else {
+                        echo '7. CRM Integration';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Les informations que vous fournissez via nos formulaires de contact sont automatiquement intégrées dans notre système CRM pour un meilleur suivi de votre demande et une personnalisation de nos services. Ces données sont traitées de manière sécurisée et confidentielle.';
+                                break;
+                            case 'he':
+                                echo 'המידע שאתם מספקים דרך טפסי יצירת הקשר שלנו משולב אוטומטית במערכת ה-CRM שלנו לטיפול טוב יותר בבקשתכם ולהתאמה אישית של השירותים שלנו. נתונים אלה מטופלים באופן מאובטח וסודי.';
+                                break;
+                            default:
+                                echo 'Information you provide through our contact forms is automatically integrated into our CRM system for better tracking of your inquiry and personalization of our services. This data is processed securely and confidentially.';
+                        }
+                    } else {
+                        echo 'Information you provide through our contact forms is automatically integrated into our CRM system for better tracking of your inquiry and personalization of our services. This data is processed securely and confidentially.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '8. Contact';
+                                break;
+                            case 'he':
+                                echo '8. צור קשר';
+                                break;
+                            default:
+                                echo '8. Contact';
+                        }
+                    } else {
+                        echo '8. Contact';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Pour toute question concernant cette politique de confidentialité ou pour exercer vos droits, contactez-nous à : privacy@alianow.com ou +972-50-123-4567';
+                                break;
+                            case 'he':
+                                echo 'לכל שאלה בנוגע למדיניות הפרטיות הזו או למימוש הזכויות שלכם, צרו קשר: privacy@alianow.com או 972-50-123-4567+';
+                                break;
+                            default:
+                                echo 'For any questions regarding this privacy policy or to exercise your rights, contact us at: privacy@alianow.com or +972-50-123-4567';
+                        }
+                    } else {
+                        echo 'For any questions regarding this privacy policy or to exercise your rights, contact us at: privacy@alianow.com or +972-50-123-4567';
+                    }
+                    ?>
+                </p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<?php get_footer(); ?> settings.';
+                        }
+                    } else {
+                        echo 'We use cookies and similar technologies to enhance your website experience, analyze traffic, and personalize content. You can control cookie usage through your browser

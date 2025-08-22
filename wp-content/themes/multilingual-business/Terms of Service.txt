@@ -1,0 +1,413 @@
+<?php
+/*
+Template Name: Terms of Service
+*/
+get_header(); ?>
+
+<main class="main-content legal-page">
+    <div class="container">
+        <div class="legal-content">
+            <h1>
+                <?php 
+                if (function_exists('pll_current_language')) {
+                    $current_lang = pll_current_language();
+                    switch($current_lang) {
+                        case 'fr':
+                            echo 'Conditions d\'Utilisation';
+                            break;
+                        case 'he':
+                            echo 'תנאי שימוש';
+                            break;
+                        default:
+                            echo 'Terms of Service';
+                    }
+                } else {
+                    echo 'Terms of Service';
+                }
+                ?>
+            </h1>
+            
+            <div class="last-updated">
+                <?php 
+                if (function_exists('pll_current_language')) {
+                    $current_lang = pll_current_language();
+                    switch($current_lang) {
+                        case 'fr':
+                            echo 'Dernière mise à jour : ' . date('d/m/Y');
+                            break;
+                        case 'he':
+                            echo 'עדכון אחרון: ' . date('d/m/Y');
+                            break;
+                        default:
+                            echo 'Last updated: ' . date('m/d/Y');
+                    }
+                } else {
+                    echo 'Last updated: ' . date('m/d/Y');
+                }
+                ?>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '1. Acceptation des Conditions';
+                                break;
+                            case 'he':
+                                echo '1. קבלת התנאים';
+                                break;
+                            default:
+                                echo '1. Acceptance of Terms';
+                        }
+                    } else {
+                        echo '1. Acceptance of Terms';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'En accédant et en utilisant le site web Alianow.com, vous acceptez d\'être lié par ces conditions d\'utilisation. Si vous n\'acceptez pas ces termes, veuillez ne pas utiliser notre site.';
+                                break;
+                            case 'he':
+                                echo 'בגישה ושימוש באתר Alianow.com, אתם מסכימים להיות קשורים בתנאי השימוש הללו. אם אינכם מסכימים לתנאים אלה, אנא אל תשתמשו באתר שלנו.';
+                                break;
+                            default:
+                                echo 'By accessing and using the Alianow.com website, you agree to be bound by these terms of service. If you do not agree to these terms, please do not use our website.';
+                        }
+                    } else {
+                        echo 'By accessing and using the Alianow.com website, you agree to be bound by these terms of service. If you do not agree to these terms, please do not use our website.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '2. Services Immobiliers';
+                                break;
+                            case 'he':
+                                echo '2. שירותי נדל"ן';
+                                break;
+                            default:
+                                echo '2. Real Estate Services';
+                        }
+                    } else {
+                        echo '2. Real Estate Services';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Alianow fournit des services de conseil et d\'intermédiation immobilière en Israël. Nos services sont destinés uniquement aux propriétaires et opérateurs de biens immobiliers légitimes. Nous ne garantissons pas la disponibilité ou les prix des propriétés présentées.';
+                                break;
+                            case 'he':
+                                echo 'אליאנאו מספקת שירותי ייעוץ ותיווך נדל"ן בישראל. השירותים שלנו מיועדים רק לבעלים ומפעילים חוקיים של נכסי נדל"ן. איננו מבטיחים זמינות או מחירים של הנכסים המוצגים.';
+                                break;
+                            default:
+                                echo 'Alianow provides real estate consultation and brokerage services in Israel. Our services are intended only for legitimate property owners and operators. We do not guarantee the availability or pricing of properties presented.';
+                        }
+                    } else {
+                        echo 'Alianow provides real estate consultation and brokerage services in Israel. Our services are intended only for legitimate property owners and operators. We do not guarantee the availability or pricing of properties presented.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '3. Utilisation Autorisée';
+                                break;
+                            case 'he':
+                                echo '3. שימוש מורשה';
+                                break;
+                            default:
+                                echo '3. Authorized Use';
+                        }
+                    } else {
+                        echo '3. Authorized Use';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Vous pouvez utiliser notre site web pour rechercher des propriétés, nous contacter pour nos services, et accéder aux informations légalement disponibles. Vous ne pouvez pas utiliser notre site pour des activités illégales, nuisibles ou abusives.';
+                                break;
+                            case 'he':
+                                echo 'תוכלו להשתמש באתר שלנו לחיפוש נכסים, ליצירת קשר עמנו לשירותים, ולגישה למידע זמין באופן חוקי. אסור להשתמש באתר שלנו לפעילויות בלתי חוקיות, מזיקות או פוגעניות.';
+                                break;
+                            default:
+                                echo 'You may use our website to search for properties, contact us for services, and access legally available information. You may not use our website for illegal, harmful, or abusive activities.';
+                        }
+                    } else {
+                        echo 'You may use our website to search for properties, contact us for services, and access legally available information. You may not use our website for illegal, harmful, or abusive activities.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '4. Propriété Intellectuelle';
+                                break;
+                            case 'he':
+                                echo '4. קניין רוחני';
+                                break;
+                            default:
+                                echo '4. Intellectual Property';
+                        }
+                    } else {
+                        echo '4. Intellectual Property';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Tout le contenu de ce site web, y compris mais sans s\'y limiter, les textes, graphiques, logos, images et logiciels, est la propriété d\'Alianow ou de ses fournisseurs de contenu et est protégé par les lois sur le droit d\'auteur.';
+                                break;
+                            case 'he':
+                                echo 'כל התוכן באתר זה, כולל אך לא רק טקסטים, גרפיקה, לוגואים, תמונות ותוכנה, הוא קניינה של אליאנאו או ספקי התוכן שלה והוא מוגן על ידי חוקי זכויות יוצרים.';
+                                break;
+                            default:
+                                echo 'All content on this website, including but not limited to text, graphics, logos, images, and software, is the property of Alianow or its content suppliers and is protected by copyright laws.';
+                        }
+                    } else {
+                        echo 'All content on this website, including but not limited to text, graphics, logos, images, and software, is the property of Alianow or its content suppliers and is protected by copyright laws.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '5. Limitation de Responsabilité';
+                                break;
+                            case 'he':
+                                echo '5. הגבלת אחריות';
+                                break;
+                            default:
+                                echo '5. Limitation of Liability';
+                        }
+                    } else {
+                        echo '5. Limitation of Liability';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Alianow ne sera pas responsable des dommages directs, indirects, incidents ou consécutifs résultant de l\'utilisation de ce site web ou de nos services. Les informations sont fournies "en l\'état" sans garantie.';
+                                break;
+                            case 'he':
+                                echo 'אליאנאו לא תהיה אחראית לנזקים ישירים, עקיפים, מקריים או נפקודים הנובעים מהשימוש באתר זה או בשירותים שלנו. המידע מסופק "כמו שהוא" ללא אחריות.';
+                                break;
+                            default:
+                                echo 'Alianow shall not be liable for any direct, indirect, incidental, or consequential damages resulting from the use of this website or our services. Information is provided "as is" without warranty.';
+                        }
+                    } else {
+                        echo 'Alianow shall not be liable for any direct, indirect, incidental, or consequential damages resulting from the use of this website or our services. Information is provided "as is" without warranty.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '6. Droit Applicable';
+                                break;
+                            case 'he':
+                                echo '6. חוק חל';
+                                break;
+                            default:
+                                echo '6. Governing Law';
+                        }
+                    } else {
+                        echo '6. Governing Law';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Ces conditions sont régies par les lois d\'Israël. Tout différend sera soumis à la juridiction exclusive des tribunaux israéliens.';
+                                break;
+                            case 'he':
+                                echo 'תנאים אלה כפופים לחוקי ישראל. כל מחלוקת תהיה נתונה לסמכות הייחודית של בתי המשפט הישראליים.';
+                                break;
+                            default:
+                                echo 'These terms are governed by the laws of Israel. Any disputes will be subject to the exclusive jurisdiction of Israeli courts.';
+                        }
+                    } else {
+                        echo 'These terms are governed by the laws of Israel. Any disputes will be subject to the exclusive jurisdiction of Israeli courts.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="legal-section">
+                <h2>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo '7. Contact';
+                                break;
+                            case 'he':
+                                echo '7. צור קשר';
+                                break;
+                            default:
+                                echo '7. Contact';
+                        }
+                    } else {
+                        echo '7. Contact';
+                    }
+                    ?>
+                </h2>
+                <p>
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Pour toute question concernant ces conditions d\'utilisation, contactez-nous à : info@alianow.com';
+                                break;
+                            case 'he':
+                                echo 'לכל שאלה בנוגע לתנאי השימוש הללו, צרו קשר: info@alianow.com';
+                                break;
+                            default:
+                                echo 'For any questions regarding these terms of service, contact us at: info@alianow.com';
+                        }
+                    } else {
+                        echo 'For any questions regarding these terms of service, contact us at: info@alianow.com';
+                    }
+                    ?>
+                </p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<style>
+.legal-page {
+    padding: 2rem 0;
+    margin-top: 80px;
+    min-height: 70vh;
+}
+
+.legal-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.legal-content h1 {
+    color: #1e40af;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.last-updated {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.legal-section {
+    margin-bottom: 2.5rem;
+}
+
+.legal-section h2 {
+    color: #1e40af;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.5rem;
+}
+
+.legal-section p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+/* RTL Support */
+.rtl .legal-content {
+    text-align: right;
+}
+
+.rtl .legal-section p {
+    text-align: justify;
+}
+
+@media (max-width: 768px) {
+    .legal-content {
+        padding: 1rem;
+        margin: 1rem;
+    }
+    
+    .legal-content h1 {
+        font-size: 2rem;
+    }
+    
+    .legal-section h2 {
+        font-size: 1.3rem;
+    }
+}
+</style>
+
+<?php get_footer(); ?>

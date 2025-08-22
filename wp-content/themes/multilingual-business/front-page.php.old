@@ -1,0 +1,719 @@
+<?php get_header(); ?>
+
+<main class="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Immobilier en Israël - Votre Partenaire de Confiance';
+                                break;
+                            case 'he':
+                                echo 'נדל"ן בישראל - השותף המהימן שלכם';
+                                break;
+                            default:
+                                echo 'Real Estate in Israel - Your Trusted Partner';
+                        }
+                    } else {
+                        echo 'Real Estate in Israel - Your Trusted Partner';
+                    }
+                    ?>
+                </h1>
+                <p class="hero-subtitle">
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Découvrez les meilleures opportunités immobilières avec nos services professionnels';
+                                break;
+                            case 'he':
+                                echo 'גלו את ההזדמנויות הטובות ביותר בנדל"ן עם השירותים המקצועיים שלנו';
+                                break;
+                            default:
+                                echo 'Discover the best real estate opportunities with our professional services';
+                        }
+                    } else {
+                        echo 'Discover the best real estate opportunities with our professional services';
+                    }
+                    ?>
+                </p>
+                <div class="hero-buttons">
+                    <a href="<?php 
+                    // Redirection vers notre formulaire CRM Enhanced selon la langue
+                    $contact_url = '';
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr': 
+                                $contact_url = '/contact-complet'; 
+                                break;
+                            case 'he': 
+                                $contact_url = '/יצירת-קשר-מלא'; 
+                                break;
+                            default: 
+                                $contact_url = '/complete-contact'; 
+                                break;
+                        }
+                    } else {
+                        $contact_url = '/complete-contact';
+                    }
+                    echo home_url($contact_url);
+                    ?>" class="btn btn-primary">
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Votre Projet Immobilier';
+                                    break;
+                                case 'he':
+                                    echo 'הפרויקט הנדל"ני שלכם';
+                                    break;
+                                default:
+                                    echo 'Your Real Estate Project';
+                            }
+                        } else {
+                            echo 'Your Real Estate Project';
+                        }
+                        ?>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Nos Services';
+                                    break;
+                                case 'he':
+                                    echo 'השירותים שלנו';
+                                    break;
+                                default:
+                                    echo 'Our Services';
+                            }
+                        } else {
+                            echo 'Our Services';
+                        }
+                        ?>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Modern property in Israel" />
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">
+                <?php 
+                if (function_exists('pll_current_language')) {
+                    $current_lang = pll_current_language();
+                    switch($current_lang) {
+                        case 'fr':
+                            echo 'Nos Services Immobiliers';
+                            break;
+                        case 'he':
+                            echo 'השירותים הנדל"ניים שלנו';
+                            break;
+                        default:
+                            echo 'Our Real Estate Services';
+                    }
+                } else {
+                    echo 'Our Real Estate Services';
+                }
+                ?>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Achat & Vente';
+                                    break;
+                                case 'he':
+                                    echo 'קנייה ומכירה';
+                                    break;
+                                default:
+                                    echo 'Buy & Sell';
+                            }
+                        } else {
+                            echo 'Buy & Sell';
+                        }
+                        ?>
+                    </h3>
+                    <p>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Accompagnement complet dans vos projets d\'achat ou de vente de propriétés en Israël.';
+                                    break;
+                                case 'he':
+                                    echo 'ליווי מלא בפרויקטי הקנייה או המכירה של נכסים בישראל.';
+                                    break;
+                                default:
+                                    echo 'Complete support for your property buying or selling projects in Israel.';
+                            }
+                        } else {
+                            echo 'Complete support for your property buying or selling projects in Israel.';
+                        }
+                        ?>
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔑</div>
+                    <h3>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Location';
+                                    break;
+                                case 'he':
+                                    echo 'השכרה';
+                                    break;
+                                default:
+                                    echo 'Rental';
+                            }
+                        } else {
+                            echo 'Rental';
+                        }
+                        ?>
+                    </h3>
+                    <p>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Gestion locative et recherche de biens à louer selon vos critères.';
+                                    break;
+                                case 'he':
+                                    echo 'ניהול השכרה וחיפוש נכסים להשכרה לפי הקריטריונים שלכם.';
+                                    break;
+                                default:
+                                    echo 'Rental management and property search according to your criteria.';
+                            }
+                        } else {
+                            echo 'Rental management and property search according to your criteria.';
+                        }
+                        ?>
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Investissement';
+                                    break;
+                                case 'he':
+                                    echo 'השקעות';
+                                    break;
+                                default:
+                                    echo 'Investment';
+                            }
+                        } else {
+                            echo 'Investment';
+                        }
+                        ?>
+                    </h3>
+                    <p>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Conseils en investissement immobilier et analyse de rentabilité.';
+                                    break;
+                                case 'he':
+                                    echo 'ייעוץ השקעות נדל"ן וניתוח רווחיות.';
+                                    break;
+                                default:
+                                    echo 'Real estate investment advice and profitability analysis.';
+                            }
+                        } else {
+                            echo 'Real estate investment advice and profitability analysis.';
+                        }
+                        ?>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Pourquoi Choisir Alianow ?';
+                                    break;
+                                case 'he':
+                                    echo 'למה לבחור באליאנאו?';
+                                    break;
+                                default:
+                                    echo 'Why Choose Alianow?';
+                            }
+                        } else {
+                            echo 'Why Choose Alianow?';
+                        }
+                        ?>
+                    </h2>
+                    <p>
+                        <?php 
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo 'Avec plus de 10 ans d\'expérience sur le marché immobilier israélien, nous offrons une expertise multilingue et un service personnalisé à chaque client.';
+                                    break;
+                                case 'he':
+                                    echo 'עם יותר מ-10 שנות ניסיון בשוק הנדל"ן הישראלי, אנו מציעים מומחיות רב-לשונית ושירות אישי לכל לקוח.';
+                                    break;
+                                default:
+                                    echo 'With over 10 years of experience in the Israeli real estate market, we offer multilingual expertise and personalized service to each client.';
+                            }
+                        } else {
+                            echo 'With over 10 years of experience in the Israeli real estate market, we offer multilingual expertise and personalized service to each client.';
+                        }
+                        ?>
+                    </p>
+                    <ul class="about-features">
+                        <li>
+                            <?php 
+                            if (function_exists('pll_current_language')) {
+                                $current_lang = pll_current_language();
+                                switch($current_lang) {
+                                    case 'fr':
+                                        echo 'Service en français, anglais et hébreu';
+                                        break;
+                                    case 'he':
+                                        echo 'שירות בצרפתית, אנגלית ועברית';
+                                        break;
+                                    default:
+                                        echo 'Service in French, English and Hebrew';
+                                }
+                            } else {
+                                echo 'Service in French, English and Hebrew';
+                            }
+                            ?>
+                        </li>
+                        <li>
+                            <?php 
+                            if (function_exists('pll_current_language')) {
+                                $current_lang = pll_current_language();
+                                switch($current_lang) {
+                                    case 'fr':
+                                        echo 'Connaissance approfondie du marché local';
+                                        break;
+                                    case 'he':
+                                        echo 'הכרה מעמיקה של השוק המקומי';
+                                        break;
+                                    default:
+                                        echo 'Deep knowledge of the local market';
+                                }
+                            } else {
+                                echo 'Deep knowledge of the local market';
+                            }
+                            ?>
+                        </li>
+                        <li>
+                            <?php 
+                            if (function_exists('pll_current_language')) {
+                                $current_lang = pll_current_language();
+                                switch($current_lang) {
+                                    case 'fr':
+                                        echo 'Réseau de partenaires de confiance';
+                                        break;
+                                    case 'he':
+                                        echo 'רשת של שותפים מהימנים';
+                                        break;
+                                    default:
+                                        echo 'Network of trusted partners';
+                                }
+                            } else {
+                                echo 'Network of trusted partners';
+                            }
+                            ?>
+                        </li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Professional team" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section avec CRM Enhanced Alianow -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <?php 
+                if (function_exists('pll_current_language')) {
+                    $current_lang = pll_current_language();
+                    switch($current_lang) {
+                        case 'fr':
+                            echo 'Démarrez Votre Projet Immobilier';
+                            break;
+                        case 'he':
+                            echo 'התחילו את הפרויקט הנדל"ני שלכם';
+                            break;
+                        default:
+                            echo 'Start Your Real Estate Project';
+                    }
+                } else {
+                    echo 'Start Your Real Estate Project';
+                }
+                ?>
+            </h2>
+            
+            <div class="contact-intro">
+                <p class="contact-description">
+                    <?php 
+                    if (function_exists('pll_current_language')) {
+                        $current_lang = pll_current_language();
+                        switch($current_lang) {
+                            case 'fr':
+                                echo 'Remplissez notre formulaire détaillé pour recevoir des recommandations personnalisées de nos experts immobiliers.';
+                                break;
+                            case 'he':
+                                echo 'מלאו את הטופס המפורט שלנו כדי לקבל המלצות מותאמות אישית ממומחי הנדל"ן שלנו.';
+                                break;
+                            default:
+                                echo 'Fill out our detailed form to receive personalized recommendations from our real estate experts.';
+                        }
+                    } else {
+                        echo 'Fill out our detailed form to receive personalized recommendations from our real estate experts.';
+                    }
+                    ?>
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@alianow.com">info@alianow.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📱</span>
+                        <div>
+                            <h4>
+                                <?php 
+                                if (function_exists('pll_current_language')) {
+                                    $current_lang = pll_current_language();
+                                    switch($current_lang) {
+                                        case 'fr':
+                                            echo 'Téléphone';
+                                            break;
+                                        case 'he':
+                                            echo 'טלפון';
+                                            break;
+                                        default:
+                                            echo 'Phone';
+                                    }
+                                } else {
+                                    echo 'Phone';
+                                }
+                                ?>
+                            </h4>
+                            <p><a href="tel:+972501234567">+972-50-123-4567</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>
+                                <?php 
+                                if (function_exists('pll_current_language')) {
+                                    $current_lang = pll_current_language();
+                                    switch($current_lang) {
+                                        case 'fr':
+                                            echo 'Adresse';
+                                            break;
+                                        case 'he':
+                                            echo 'כתובת';
+                                            break;
+                                        default:
+                                            echo 'Address';
+                                    }
+                                } else {
+                                    echo 'Address';
+                                }
+                                ?>
+                            </h4>
+                            <p>Tel Aviv, Israel</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Horaires d'ouverture -->
+                    <div class="contact-item">
+                        <span class="contact-icon">🕒</span>
+                        <div>
+                            <h4>
+                                <?php 
+                                if (function_exists('pll_current_language')) {
+                                    $current_lang = pll_current_language();
+                                    switch($current_lang) {
+                                        case 'fr':
+                                            echo 'Horaires';
+                                            break;
+                                        case 'he':
+                                            echo 'שעות פעילות';
+                                            break;
+                                        default:
+                                            echo 'Office Hours';
+                                    }
+                                } else {
+                                    echo 'Office Hours';
+                                }
+                                ?>
+                            </h4>
+                            <p>
+                                <?php 
+                                if (function_exists('pll_current_language')) {
+                                    $current_lang = pll_current_language();
+                                    switch($current_lang) {
+                                        case 'fr':
+                                            echo 'Dim-Jeu: 9h-18h';
+                                            break;
+                                        case 'he':
+                                            echo 'א\'-ה\': 9:00-18:00';
+                                            break;
+                                        default:
+                                            echo 'Sun-Thu: 9am-6pm';
+                                    }
+                                } else {
+                                    echo 'Sun-Thu: 9am-6pm';
+                                }
+                                ?>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulaire CRM Enhanced Alianow -->
+                <div class="contact-form-container">
+                    <div class="contact-form">
+                        <?php 
+                        // Formulaire CRM Enhanced Alianow multilingue
+                        if (function_exists('pll_current_language')) {
+                            $current_lang = pll_current_language();
+                            switch($current_lang) {
+                                case 'fr':
+                                    echo do_shortcode('[alianow_enhanced_contact title="Trouvons votre propriété idéale en Israël"]');
+                                    break;
+                                case 'he':
+                                    echo do_shortcode('[alianow_enhanced_contact title="בואו נמצא את הנכס האידיאלי שלכם בישראל"]');
+                                    break;
+                                default:
+                                    echo do_shortcode('[alianow_enhanced_contact title="Let\'s Find Your Ideal Property in Israel"]');
+                            }
+                        } else {
+                            echo do_shortcode('[alianow_enhanced_contact title="Let\'s Find Your Ideal Property in Israel"]');
+                        }
+                        ?>
+                    </div>
+                    
+                    <!-- Message de confiance -->
+                    <div class="trust-message">
+                        <p>
+                            <span class="trust-icon">🔒</span>
+                            <?php 
+                            if (function_exists('pll_current_language')) {
+                                $current_lang = pll_current_language();
+                                switch($current_lang) {
+                                    case 'fr':
+                                        echo 'Vos informations sont sécurisées et ne seront jamais partagées.';
+                                        break;
+                                    case 'he':
+                                        echo 'המידע שלכם מאובטח ולעולם לא יועבר לצד שלישי.';
+                                        break;
+                                    default:
+                                        echo 'Your information is secure and will never be shared.';
+                                }
+                            } else {
+                                echo 'Your information is secure and will never be shared.';
+                            }
+                            ?>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<style>
+/* Styles pour la section contact améliorée */
+.contact-section {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact-description {
+    font-size: 1.1rem;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.contact-info {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.contact-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+}
+
+.contact-item h4 {
+    margin: 0 0 0.5rem 0;
+    color: #1e40af;
+    font-weight: 600;
+}
+
+.contact-item p {
+    margin: 0;
+    color: #64748b;
+}
+
+.contact-item a {
+    color: #1e40af;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: #3b82f6;
+    text-decoration: underline;
+}
+
+.contact-form-container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.trust-message {
+    padding: 1rem 2rem 2rem;
+    text-align: center;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+}
+
+.trust-message p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.trust-icon {
+    color: #10b981;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .contact-info {
+        order: 2;
+    }
+    
+    .contact-form-container {
+        order: 1;
+    }
+}
+
+@media (max-width: 640px) {
+    .contact-section {
+        padding: 2rem 0;
+    }
+    
+    .contact-info {
+        padding: 1.5rem;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .contact-icon {
+        font-size: 2rem;
+    }
+}
+</style>
+
+<?php get_footer(); ?>
